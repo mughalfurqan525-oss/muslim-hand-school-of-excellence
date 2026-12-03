@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Learn how to apply for a teaching position at Muslim Hands School of Excellence and review the application information before applying.">
+  <title>Teacher Application | Muslim Hands School of Excellence</title>
+  <script src="assets/theme.js"></script><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="announcement"><div class="container"><span>TEACHER CAREERS · PRIVATE APPLICATION</span><span><a href="teacher-careers.html" style="color:#256aa5">Back to Teacher Careers</a></span></div></div>
+  <header class="home-header"><div class="container nav home-nav"><a class="home-brand" href="index.html" aria-label="Muslim Hands School of Excellence home"><span class="home-brand-mark"><img src="imag/logo-transparent.png" alt="Muslim Hands logo"></span><span class="home-brand-copy"><span class="home-brand-name">Muslim Hands</span><span class="home-brand-sub">School of Excellence</span></span></a><nav class="home-main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="academics.html">Academics <span aria-hidden="true">⌄</span></a><a href="admissions.html">Admissions <span aria-hidden="true">⌄</span></a><a href="classes.html">Facilities <span aria-hidden="true">⌄</span></a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><a class="home-apply" href="admission-form.html">Apply Now <span aria-hidden="true">→</span></a><button type="button" class="menu-toggle" aria-expanded="false">MENU ☰</button></div><nav class="mobile-nav" aria-label="Mobile navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="classes.html">Facilities</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="admission-form.html">Apply for Admission</a></nav></header>
+  <main>
+    <section class="page-hero"><div class="container"><div class="breadcrumbs">MUSLIM HANDS / TEACHER CAREERS / APPLICATION</div><h1>Teacher Application</h1><p>This private application is only for candidates applying for teaching jobs. It is separate from student admissions.</p></div></section>
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Teaching position application</div><h2>Tell us about yourself</h2><p>Complete all required fields. Upload files in PDF, DOC or DOCX format for documents, or JPG, PNG or WebP format for your photograph. Maximum file size: 5 MB per file.</p></div>
+        <div class="form-wrap">
+          <div id="teacher-backend-notice" class="notice" role="status" aria-live="polite">Teacher applications are accepted only when the secure application service is configured.</div>
+          <form id="teacher-application-form" class="form-grid" data-api-form="teacher-application" enctype="multipart/form-data" novalidate>
+            <div class="field"><label for="teacher-full-name">Full Name *</label><input id="teacher-full-name" name="fullName" autocomplete="name" required maxlength="160" placeholder="Your full legal name"></div>
+            <div class="field"><label for="teacher-father-name">Father's Name *</label><input id="teacher-father-name" name="fatherName" required maxlength="160" placeholder="Father's full name"></div>
+            <div class="field"><label for="teacher-date-of-birth">Date of Birth *</label><input id="teacher-date-of-birth" name="dateOfBirth" type="date" autocomplete="bday" required></div>
+            <div class="field"><label for="teacher-gender">Gender *</label><select id="teacher-gender" name="gender" required><option value="">Select an option</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select></div>
+            <div class="field"><label for="teacher-phone">Contact Number *</label><input id="teacher-phone" name="phoneNumber" type="tel" autocomplete="tel" required maxlength="40" placeholder="Phone number"></div>
+            <div class="field"><label for="teacher-whatsapp">WhatsApp Number *</label><input id="teacher-whatsapp" name="whatsAppNumber" type="tel" required maxlength="40" placeholder="WhatsApp number"></div>
+            <div class="field full"><label for="teacher-email">Email Address *</label><input id="teacher-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="name@example.com"></div>
+            <div class="field full"><label for="teacher-home-address">Complete Home Address *</label><textarea id="teacher-home-address" name="homeAddress" autocomplete="street-address" required maxlength="1000" placeholder="Street address, city and postal or regional details"></textarea></div>
+            <div class="field"><label for="teacher-qualification">Educational Qualification *</label><input id="teacher-qualification" name="educationalQualification" required maxlength="200" placeholder="Highest relevant qualification"></div>
+            <div class="field"><label for="teacher-degree-details">Degree / Certificate Details *</label><textarea id="teacher-degree-details" name="degreeCertificateDetails" required maxlength="2000" placeholder="Award, subject, institution and year"></textarea></div>
+            <div class="field"><label for="teacher-experience">Teaching Experience *</label><textarea id="teacher-experience" name="teachingExperience" required maxlength="2000" placeholder="Years, grades and relevant teaching responsibilities"></textarea></div>
+            <div class="field"><label for="teacher-previous-school">Previous School Name *</label><input id="teacher-previous-school" name="previousSchoolName" required maxlength="200" placeholder="Previous school, or write Not applicable"></div>
+            <div class="field"><label for="teacher-subject">Subject Specialization *</label><input id="teacher-subject" name="subjectSpecialization" required maxlength="300" placeholder="Subject or subject areas"></div>
+            <div class="field"><label for="teacher-classes">Classes You Can Teach *</label><input id="teacher-classes" name="classesCanTeach" required maxlength="300" placeholder="Relevant grades or age groups"></div>
+            <div class="field full"><label for="teacher-cv">Upload CV / Resume * (PDF, DOC, DOCX; max 5 MB)</label><input id="teacher-cv" name="cvResume" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required></div>
+            <div class="field full"><label for="teacher-certificates">Upload Educational Certificates * (PDF, JPG, PNG or WebP; up to 5 MB each, max 10 files)</label><input id="teacher-certificates" name="educationalCertificates" type="file" accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp" multiple required></div>
+            <div class="field full"><label for="teacher-photo">Upload Recent Photograph * (JPG, PNG or WebP; max 5 MB)</label><input id="teacher-photo" name="recentPhotograph" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" required></div>
+            <div class="field full"><label for="teacher-motivation">Why do you want to join our school? *</label><textarea id="teacher-motivation" name="motivation" required maxlength="3000" placeholder="Describe your motivation and what you hope to contribute"></textarea></div>
+            <div class="field full"><button id="teacher-submit" class="btn" type="submit">SUBMIT TEACHER APPLICATION ↗</button> <button class="btn form-clear" type="reset">CLEAR FORM</button><div id="teacher-application-response" class="form-response" role="status" aria-live="polite"></div></div>
+          </form>
+          <div class="notice">Privacy notice: applications and uploaded files must only be sent to the school's configured secure backend. Do not upload sensitive documents unless the application system confirms it is connected and secure. Student admission records are handled separately.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><div class="footer-grid"><div><a class="brand" href="index.html"><span class="crest"><img src="imag/school.imag.png.png" alt="Muslim Hands logo"></span><span><div class="brand-name">MUSLIM HANDS</div><div class="brand-sub">SCHOOL OF EXCELLENCE</div></span></a><p style="max-width:300px;margin-top:20px">Teacher recruitment applications are private and separate from student admissions.</p></div><div><h4>Careers</h4><a href="teacher-careers.html">Teacher Careers</a><a href="teacher-application.html">Apply as a Teacher</a><a href="teacher-applications-admin.html">Staff Applications Dashboard</a></div><div><h4>For Families</h4><a href="admissions.html">Student Admissions</a><a href="admission-form.html">Student Admission Enquiry</a><a href="faqs.html">Frequently Asked Questions</a></div><div><h4>Contact</h4><a href="contact.html">Contact the School</a><a href="index.html">Home</a></div></div><div class="footer-bottom"><span>© 2026 Muslim Hands School of Excellence. All rights reserved.</span><span>BLUE · WHITE · LIGHT GREY</span></div></div></footer>
+  <script src="assets/app-config.js"></script><script src="script.js"></script>
+</body>
+</html>
