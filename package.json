@@ -1,0 +1,23 @@
+{
+  "name": "muslim-hands-school-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Muslim Hands School of Excellence public website and administration backend",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "node server/server.js",
+    "start": "node server/server.js",
+    "check": "node --check server/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^10.6.1"
+  }
+}
