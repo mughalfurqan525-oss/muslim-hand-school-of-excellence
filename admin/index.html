@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin Dashboard | Muslim Hands School of Excellence</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main id="login-view" class="login-view">
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="login-brand">
+        <img src="../imag/logo-transparent.png" alt="Muslim Hands School of Excellence">
+        <div><strong>Muslim Hands</strong><span>School of Excellence</span></div>
+      </div>
+      <h1 id="login-title">Administrator Login</h1>
+      <p>This GitHub Pages preview is static. Sign-in, records, forms and uploads require the Node.js backend and are not available here.</p>
+      <form id="login-form">
+        <label for="login-email">Email address</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+        <div id="login-error" class="form-error" role="alert"></div>
+        <button class="primary-button" type="submit">Sign in</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="dashboard-view" class="dashboard-shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar-brand" href="/admin/" aria-label="Admin dashboard home">
+        <img src="../imag/logo-transparent.png" alt="">
+        <span><strong>Muslim Hands</strong><small>Admin Portal</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Dashboard navigation">
+        <button class="nav-item active" data-view="overview"><span>⌂</span>Overview</button>
+        <button class="nav-item" data-view="students"><span>◉</span>Students</button>
+        <button class="nav-item" data-view="admissions"><span>▣</span>Admissions</button>
+        <button class="nav-item" data-view="teachers"><span>♙</span>Teachers</button>
+        <button class="nav-item" data-view="teacherApplications"><span>▤</span>Teacher Applications</button>
+        <button class="nav-item" data-view="staff"><span>◆</span>Staff</button>
+        <button class="nav-item" data-view="enquiries"><span>✉</span>Enquiries</button>
+        <button class="nav-item" data-view="events"><span>◷</span>Events</button>
+        <button class="nav-item" data-view="gallery"><span>▧</span>Gallery</button>
+        <button class="nav-item" data-view="faqs"><span>?</span>FAQs</button>
+        <button class="nav-item" data-view="announcements"><span>●</span>Announcements</button>
+        <button class="nav-item" data-view="pages"><span>▤</span>Page Content</button>
+        <button class="nav-item" data-view="settings"><span>⚙</span>School Settings</button>
+      </nav>
+      <button id="logout-button" class="logout-button" type="button">↪ Logout</button>
+    </aside>
+
+    <section class="main-panel">
+      <header class="topbar">
+        <button id="menu-button" class="menu-button" type="button" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div><strong id="page-title">Overview</strong><span id="page-subtitle">School administration summary</span></div>
+        <div class="admin-profile"><span id="admin-avatar">A</span><div><strong id="admin-name">Administrator</strong><small id="admin-role">Admin</small></div></div>
+      </header>
+
+      <div class="content">
+        <section id="view-overview" class="dashboard-view active" data-page="overview"></section>
+        <section id="view-students" class="dashboard-view" data-page="students"></section>
+        <section id="view-admissions" class="dashboard-view" data-page="admissions"></section>
+        <section id="view-teachers" class="dashboard-view" data-page="teachers"></section>
+        <section id="view-teacherApplications" class="dashboard-view" data-page="teacherApplications"></section>
+        <section id="view-staff" class="dashboard-view" data-page="staff"></section>
+        <section id="view-enquiries" class="dashboard-view" data-page="enquiries"></section>
+        <section id="view-events" class="dashboard-view" data-page="events"></section>
+        <section id="view-gallery" class="dashboard-view" data-page="gallery"></section>
+        <section id="view-faqs" class="dashboard-view" data-page="faqs"></section>
+        <section id="view-announcements" class="dashboard-view" data-page="announcements"></section>
+        <section id="view-pages" class="dashboard-view" data-page="pages"></section>
+        <section id="view-settings" class="dashboard-view" data-page="settings"></section>
+      </div>
+    </section>
+  </div>
+
+  <dialog id="record-dialog" class="record-dialog">
+    <form id="record-form" method="dialog">
+      <header class="dialog-header"><div><small id="dialog-kicker">Record</small><h2 id="dialog-title">Add record</h2></div><button class="icon-button" value="cancel" formnovalidate aria-label="Close">×</button></header>
+      <div id="dialog-fields" class="dialog-fields"></div>
+      <footer class="dialog-actions"><button class="secondary-button" value="cancel" formnovalidate>Cancel</button><button id="dialog-save" class="primary-button" value="default">Save record</button></footer>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
